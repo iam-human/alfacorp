@@ -1,0 +1,192 @@
+/* ==========================================================================
+   AlfaCorp Enterprise CMS — Custom Filament Theme Enhancements
+   ========================================================================== */
+
+:root {
+    --alfa-primary: #0099d6;
+    --alfa-cyan: #02bbff;
+    --alfa-navy: #0f172a;
+    --alfa-surface-border: rgba(15, 23, 42, 0.08);
+    --alfa-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.03);
+    --alfa-shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+}
+
+.dark {
+    --alfa-surface-border: rgba(255, 255, 255, 0.08);
+    --alfa-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
+    --alfa-shadow-md: 0 10px 28px -6px rgba(0, 0, 0, 0.45);
+}
+
+/* Smooth base typography */
+.fi-body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Collapse brand text cleanly when desktop sidebar is collapsed */
+@media (min-width: 1024px) {
+    aside.fi-sidebar:not(.fi-sidebar-open) .alfacorp-brand-text {
+        display: none;
+    }
+
+    aside.fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-header {
+        justify-content: center;
+        padding-inline: 0.75rem;
+    }
+}
+
+/* Sidebar styling */
+.fi-sidebar {
+    background-color: #ffffff !important;
+    border-inline-end: 1px solid var(--alfa-surface-border);
+}
+
+.dark .fi-sidebar {
+    background-color: #0b1120 !important;
+}
+
+.fi-sidebar-header {
+    border-bottom: 1px solid var(--alfa-surface-border);
+    box-shadow: none !important;
+}
+
+.fi-sidebar-group-label {
+    font-size: 0.7rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase;
+    color: #64748b !important;
+}
+
+.dark .fi-sidebar-group-label {
+    color: #94a3b8 !important;
+}
+
+.fi-sidebar-item-button {
+    border-radius: 0.625rem !important;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.fi-sidebar-item-active > .fi-sidebar-item-button {
+    background: linear-gradient(135deg, rgba(2, 187, 255, 0.14), rgba(0, 153, 214, 0.08)) !important;
+    box-shadow: inset 3px 0 0 #02bbff;
+}
+
+.dark .fi-sidebar-item-active > .fi-sidebar-item-button {
+    background: linear-gradient(135deg, rgba(2, 187, 255, 0.2), rgba(0, 153, 214, 0.1)) !important;
+}
+
+/* Topbar glassmorphism */
+.fi-topbar > nav {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.88) !important;
+    border-bottom: 1px solid var(--alfa-surface-border);
+    box-shadow: none !important;
+}
+
+.dark .fi-topbar > nav {
+    background-color: rgba(15, 23, 42, 0.86) !important;
+}
+
+/* Main content subtle background */
+.fi-main-ctn {
+    background-color: #f8fafc;
+}
+
+.dark .fi-main-ctn {
+    background-color: #090d16;
+}
+
+/* Stats Overview Cards */
+.fi-wi-stats-overview-stat {
+    border-radius: 0.875rem !important;
+    box-shadow: var(--alfa-shadow-sm) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.fi-wi-stats-overview-stat:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--alfa-shadow-md) !important;
+}
+
+/* Form Sections & Table Containers */
+.fi-section,
+.fi-ta-ctn,
+.fi-wi-table {
+    border-radius: 0.875rem !important;
+    box-shadow: var(--alfa-shadow-sm) !important;
+}
+
+.fi-ta-header-ctn {
+    border-bottom: 1px solid var(--alfa-surface-border);
+}
+
+.fi-ta-table thead tr {
+    background-color: #f8fafc;
+}
+
+.dark .fi-ta-table thead tr {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Primary Buttons polish */
+.fi-btn-color-primary {
+    box-shadow: 0 2px 6px rgba(0, 153, 214, 0.22);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.fi-btn-color-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 153, 214, 0.32);
+}
+
+/* Login Page Corporate Backdrop */
+.fi-simple-layout {
+    background:
+        radial-gradient(circle at 15% 15%, rgba(2, 187, 255, 0.12), transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(0, 153, 214, 0.10), transparent 40%),
+        #f1f5f9 !important;
+}
+
+.dark .fi-simple-layout {
+    background:
+        radial-gradient(circle at 15% 15%, rgba(2, 187, 255, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(0, 153, 214, 0.10), transparent 40%),
+        #070b14 !important;
+}
+
+.fi-simple-main {
+    border-radius: 1rem !important;
+    border-top: 3px solid #02bbff;
+    box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.12) !important;
+}
+
+.dark .fi-simple-main {
+    box-shadow: 0 20px 45px -12px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* Mobile & Tablet Responsive Refinements */
+@media (max-width: 767px) {
+    .fi-main {
+        padding-inline: 1rem !important;
+    }
+
+    .fi-header {
+        gap: 0.75rem !important;
+    }
+
+    .fi-header-heading {
+        font-size: 1.375rem !important;
+        line-height: 1.3 !important;
+    }
+
+    .fi-ta-content {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .fi-topbar .alfacorp-brand-text {
+        display: flex;
+    }
+}

@@ -33,7 +33,7 @@
                     'https://images.unsplash.com/photo-1542744094-3a31f103e35f?auto=format&fit=crop&w=800&q=80',
                     'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80',
                 ];
-                $thumbnailUrl = $portfolio->thumbnail ? Storage::url($portfolio->thumbnail) : $fallbacks[$loop->index % count($fallbacks)];
+                $thumbnailUrl = $portfolio->thumbnail_url ?: $fallbacks[$loop->index % count($fallbacks)];
             @endphp
             
             <div class="{{ $itemWidthClass }} group relative overflow-hidden rounded-[2rem] aspect-[3/4] shadow-md hover:shadow-2xl transition-all duration-500" data-aos="fade-up" data-aos-delay="{{ $loop->index * 100 }}">

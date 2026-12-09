@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#e2e8f0"/>
+  <!-- Desktop App Window -->
+  <rect x="40" y="40" width="1120" height="720" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Titlebar -->
+  <rect x="40" y="40" width="1120" height="48" rx="18" fill="#0f172a"/>
+  <rect x="40" y="68" width="1120" height="20" fill="#0f172a"/>
+  <circle cx="72" cy="64" r="7" fill="#ef4444"/>
+  <circle cx="96" cy="64" r="7" fill="#f59e0b"/>
+  <circle cx="120" cy="64" r="7" fill="#10b981"/>
+  <text x="155" y="69" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">AlfaPOS Desktop ERP — Laporan Laba Rugi &amp; Pajak</text>
+  <!-- Sidebar -->
+  <rect x="40" y="88" width="220" height="672" fill="#1e293b"/>
+  <rect x="60" y="118" width="180" height="42" rx="10" fill="#2563eb"/>
+  <text x="80" y="144" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Laporan Laba Rugi </text>
+  <rect x="60" y="178" width="180" height="36" rx="8" fill="#334155"/>
+  <rect x="60" y="226" width="180" height="36" rx="8" fill="#334155"/>
+  <rect x="60" y="274" width="180" height="36" rx="8" fill="#334155"/>
+  <rect x="60" y="322" width="180" height="36" rx="8" fill="#334155"/>
+  <!-- Header inside workspace -->
+  <rect x="290" y="116" width="840" height="80" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="316" y="150" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="800" fill="#0f172a">Laporan Laba Rugi &amp; Pajak</text>
+  <text x="316" y="176" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#64748b">Ekspor Excel/PDF Laporan Keuangan Harian hingga Tahunan</text>
+  <rect x="960" y="136" width="145" height="38" rx="10" fill="#2563eb"/>
+  <text x="985" y="160" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">HALAMAN 5 / 5</text>
+  
+            <rect x="290" y="220" width="265" height="130" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+            <rect x="310" y="242" width="44" height="10" rx="5" fill="#38bdf8" opacity="0.6"/>
+            <text x="310" y="285" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="800" fill="#0f172a">Neraca &amp; Laba Rugi</text>
+            <rect x="310" y="310" width="160" height="8" rx="4" fill="#e2e8f0"/>
+            
+            <rect x="575" y="220" width="265" height="130" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+            <rect x="595" y="242" width="44" height="10" rx="5" fill="#38bdf8" opacity="0.6"/>
+            <text x="595" y="285" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="800" fill="#0f172a">Rekap PPN</text>
+            <rect x="595" y="310" width="160" height="8" rx="4" fill="#e2e8f0"/>
+            
+            <rect x="860" y="220" width="265" height="130" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+            <rect x="880" y="242" width="44" height="10" rx="5" fill="#38bdf8" opacity="0.6"/>
+            <text x="880" y="285" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="800" fill="#0f172a">Audit Log Kasir</text>
+            <rect x="880" y="310" width="160" height="8" rx="4" fill="#e2e8f0"/>
+            
+  <!-- Data table area -->
+  <rect x="290" y="375" width="840" height="350" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="290" y="375" width="840" height="46" rx="14" fill="#f1f5f9"/>
+  <text x="316" y="403" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#334155">DATA TRANSAKSI &amp; INVENTORI REAL-TIME</text>
+  <rect x="316" y="445" width="788" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="316" y="505" width="788" height="44" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="316" y="565" width="788" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="316" y="625" width="788" height="44" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+</svg>

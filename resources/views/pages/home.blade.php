@@ -496,7 +496,7 @@
                                 'https://images.unsplash.com/photo-1542744094-3a31f103e35f?auto=format&fit=crop&w=800&q=80',
                                 'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80',
                             ];
-                            $thumbnailUrl = $portfolio->thumbnail ? Storage::url($portfolio->thumbnail) : $fallbacks[$index % count($fallbacks)];
+                            $thumbnailUrl = $portfolio->thumbnail_url ?: $fallbacks[$index % count($fallbacks)];
                         @endphp
                         <div class="flex-shrink-0 w-[85%] sm:w-[48%] lg:w-[31.5%] snap-center group relative overflow-hidden rounded-[2rem] aspect-[3/4] shadow-md hover:shadow-2xl transition-all duration-500" data-aos="fade-up" data-aos-delay="{{ $index * 100 }}">
                             

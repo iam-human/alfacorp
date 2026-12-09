@@ -58,7 +58,8 @@ class PortfolioResource extends Resource
     {
         return $table
             ->columns([
-                Tables\Columns\ImageColumn::make('thumbnail'),
+                Tables\Columns\ImageColumn::make('thumbnail')
+                    ->getStateUsing(fn (Portfolio $record): ?string => $record->thumbnail_url),
                 Tables\Columns\TextColumn::make('title')->searchable(),
                 Tables\Columns\TextColumn::make('category.name')->searchable(),
                 Tables\Columns\IconColumn::make('is_featured')->boolean(),
